@@ -1,56 +1,39 @@
-import project1 from "../asset/projects/project-1.png";
-import project2 from "../asset/projects/project-2.png";
-import project3 from "../asset/projects/project-3.png";
-import project4 from "../asset/projects/project-4.png";
+import cloudCartImg from "../asset/projects/cloudcart.jpg";
+import plantDiseaseImg from "../asset/projects/plant-disease.jpg";
 
-export const HERO_CONTENT = `A Passionate 3rd year B.Tech Information Technology student with skill in UI/UX design, React.js development, video editing, and poster designing. Proficient in modern web technologies and design tools, with a keen eye for creating engaging and usercentric digital experiences. Seeking opportunities to apply my diverse skill set in a dynamic environment and contribute to innovative projects. `;
+export const HERO_CONTENT = `Aspiring Cloud and DevOps Engineer with hands-on training in Microsoft Azure, Linux, Networking, Infrastructure as Code (Terraform), containerization (Docker, Kubernetes/AKS), and CI/CD (Azure DevOps YAML, ArgoCD). Experienced in building automated deployment pipelines with security scanning (Trivy) and GitOps workflows for Python microservices. Seeking an entry-level role in DevOps, CI/CD, or Azure Cloud Support to build and maintain reliable, secure, and scalable environments.`;
 
-export const ABOUT_TEXT = `I am a dedicated and versatile full stack developer with a passion for creating efficient and user-friendly web applications. With 5 years of professional experience, I have worked with a variety of technologies, including React, Next.js, Node.js, MySQL, PostgreSQL, and MongoDB. My journey in web development began with a deep curiosity for how things work, and it has evolved into a career where I continuously strive to learn and adapt to new challenges. I thrive in collaborative environments and enjoy solving complex problems to deliver high-quality solutions. Outside of coding, I enjoy staying active, exploring new technologies, and contributing to open-source projects.`;
+export const ABOUT_TEXT = `Aspiring Cloud and DevOps Engineer and B.Tech Information Technology graduate from Dr. Mahalingam College of Engineering and Technology (2022–2026, CGPA: 7.6/10.0) with hands-on training in Microsoft Azure, Linux, Networking, Infrastructure as Code (Terraform), containerization (Docker, Kubernetes/AKS), and CI/CD (Azure DevOps YAML, ArgoCD). Experienced in building automated deployment pipelines with Trivy security scanning and GitOps workflows for Python microservices.`;
 
 export const EXPERIENCES = [
   {
-    year: " June-july 2024 ",
-    role: "Data Science Intern ",
-    company: "Techvolt Software, Coimbatore.",
-    description: `      Completed a 15-day Data Science internship at Techvolt Software, focusing on data collection, cleaning, and visualization using Python. Gained experience with libraries like pandas, NumPy, and matplotlib. Explored Data Science Libraries and applied them in a practical project. Enhanced skills in data analysis and problem-solving through data-driven approaches.`,
-    technologies: ["Google Colab", "Python"],
+    year: "Jun 2026 - Dec 2026",
+    role: "Junior Systems Engineer Trainee",
+    company: "EPAM Systems, Hyderabad, India",
+    description: `Completed structured foundational training in Linux administration, Git, computer networking, Python, and Docker, followed by specialization in Microsoft Azure, Terraform, Azure DevOps, and Kubernetes. Applied cloud and DevOps practices in an end-to-end team capstone project spanning infrastructure provisioning, containerization, multi-stage CI/CD, GitOps deployment, and post-deployment monitoring.`,
+    technologies: ["Azure", "Terraform", "Docker", "Kubernetes", "Azure DevOps", "Linux"],
   },
- 
 ];
 
 export const PROJECTS = [
   {
-    title: "LMS Website",
-    image: project1,
+    title: "CloudCart: Cloud-Native E-Commerce Platform",
+    image: cloudCartImg,
     description:
-     "An website to learn and also has the login features and student dashboard. Also has the admin panel and a super admin panel. It is created with recat.js and express js",
-    technologies: [ "React", "Vite", "CSS" , "Node.js", "MongoDB"],
+      "Team Project (Role: Application CI/CD Pipeline). Built multi-stage Azure DevOps YAML pipelines for four Python microservices separating pull request validation from post-merge build and deployment. Automated linting, testing, dependency audits, Docker Compose smoke tests, Trivy container image scanning, and ACR pushes with service connections and pipeline secrets. Promoted dev, QA, stage, and prod via GitOps pull requests reconciled to AKS with ArgoCD, deploying the frontend to Azure App Service and backend services to Azure Functions with post-deployment health checks.",
+    technologies: ["Azure DevOps", "Docker", "AKS", "ArgoCD", "Trivy", "Python"],
   },
   {
-    title: "Gemini Clone",
-    image: project2,
+    title: "Plant Disease Classification",
+    image: plantDiseaseImg,
     description:
-      "A Clone of Gemini AI done with ReactJS + Vite, API Key from Google AI Studio.",
-    technologies: ["React", "Vite", "CSS", "Gemini API"],
-  },
-  {
-    title: "Course Web Application",
-    image: project3,
-    description:
-      "It is a normal travel static page with an minimal UI designs created with ReactJS.",
-    technologies: ["React","Vite", "CSS"],
-  },
-  {
-    title: "Blogging Platform",
-    image: project4,
-    description:
-      "This is a Student Information System where the UI is developed using ReactJS + Vite, MongoDB for Database Connention",
-    technologies: ["HTML", "CSS", "JavaScript"],
+      "Final-Year B.Tech Project (Hybrid DenseNet201–EfficientNetV2-M). Developed the React frontend interface for image upload, preprocessing triggers, and displaying plant disease classification results clearly to end users. Built the end-to-end application pipeline connecting user image inputs from the web interface to the hybrid DenseNet201–EfficientNetV2-M inference workflow using local file-based data handling.",
+    technologies: ["React", "DenseNet201", "EfficientNetV2-M", "Python"],
   },
 ];
 
 export const CONTACT = {
-  address: "50, Golden City, Vadugalayam, Pollachi, Coimbatore ",
-  phoneNo: "+91 79044 02889 ",
+  address: "Tamil Nadu, India",
+  phoneNo: "+91-7904402889",
   email: "abdulrazaak2222@gmail.com",
 };

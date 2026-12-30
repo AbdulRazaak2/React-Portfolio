@@ -1,7 +1,6 @@
-import { FaFigma, FaNode } from "react-icons/fa"
-import { RiReactjsLine } from "react-icons/ri"
-import { SiCanva, SiMongodb } from "react-icons/si"
-import { TbBrandNextjs  } from "react-icons/tb"
+import { FaDocker, FaLinux, FaPython } from "react-icons/fa"
+import { SiArgo, SiKubernetes, SiTerraform } from "react-icons/si"
+import { VscAzure, VscAzureDevops } from "react-icons/vsc"
 import { motion } from "framer-motion"
 
 const iconVariants= (duration)=>({
@@ -35,49 +34,73 @@ const Technologies = () => {
         <motion.div
                initial="inital"
                animate="animate"
-               variants={iconVariants(2.5)} >
-                <RiReactjsLine className="text-7xl text-cyan-400" />
+               variants={iconVariants(2.5)}
+               title="Microsoft Azure"
+               className="p-4">
+                <VscAzure className="text-7xl text-sky-500" aria-label="Microsoft Azure" />
             </motion.div>
 
             <motion.div 
             initial="inital"
             animate="animate"
             variants={iconVariants(3)}
-
+            title="Terraform"
             className="p-4">
-                <TbBrandNextjs className="text-7xl" />
+                <SiTerraform className="text-7xl text-purple-500" aria-label="Terraform" />
             </motion.div>
 
             <motion.div 
             initial="inital"
             animate="animate"
             variants={iconVariants(5)}
+            title="Azure DevOps"
             className="p-4">
-                <SiMongodb className="text-7xl text-cyan-400" />
+                <VscAzureDevops className="text-7xl text-blue-500" aria-label="Azure DevOps" />
             </motion.div>
 
             <motion.div 
              initial="inital"
                animate="animate"
                variants={iconVariants(2)}
+               title="Docker"
             className="p-4">
-                < FaFigma className="text-7xl" />
+                <FaDocker className="text-7xl text-sky-400" aria-label="Docker" />
             </motion.div>
 
             <motion.div
              initial="inital"
                animate="animate"
                variants={iconVariants(6)}
+               title="Kubernetes"
             className="p-4">
-                < FaNode className="text-7xl text-green-500" />
+                <SiKubernetes className="text-7xl text-blue-400" aria-label="Kubernetes" />
             </motion.div>
 
             <motion.div 
              initial="inital"
                animate="animate"
                variants={iconVariants(4)}
+               title="ArgoCD"
             className="p-4">
-                <SiCanva className="text-7xl text-blue-400" />
+                <SiArgo className="text-7xl text-orange-400" aria-label="ArgoCD" />
+            </motion.div>
+
+            <motion.div 
+             initial="inital"
+               animate="animate"
+               variants={iconVariants(3.5)}
+               title="Linux"
+            className="p-4">
+                <FaLinux className="text-7xl text-stone-200" aria-label="Linux" />
+            </motion.div>
+
+            <motion.div 
+             initial="inital"
+               animate="animate"
+               variants={iconVariants(4.5)}
+               title="Python"
+            className="p-4">
+                <FaPython className="text-7xl text-yellow-400" aria-label="Python" />
             </motion.div>
         </motion.div>
     </div>
