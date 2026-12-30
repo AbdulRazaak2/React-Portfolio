@@ -35,5 +35,5 @@ export const PROJECTS = [
 export const CONTACT = {
   address: "Tamil Nadu, India",
   phoneNo: "+91-7904402889",
-  email: "abdulrazaak2222@gmail.com",
+  email: "abdulrazaakh22@gmail.com",
 };
